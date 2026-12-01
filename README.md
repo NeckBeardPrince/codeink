@@ -1,3 +1,5 @@
+[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/NeckBeardPrince/codeink)
+
 # codeink
 
 Self-hostable web app that converts plaintext code into syntax-highlighted rich text, optimized for pasting into **Microsoft Outlook** with formatting preserved.
